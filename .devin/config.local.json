@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(node)",
+      "Exec(npm)",
+      "Exec(python)",
+      "Exec(sleep)",
+      "Exec(curl)"
+    ]
+  }
+}
